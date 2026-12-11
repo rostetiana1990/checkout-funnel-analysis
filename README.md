@@ -34,5 +34,5 @@ Start with the mobile transition from shipping to billing. Review checkout error
 ## Project files
 
 - [PostgreSQL queries](sql/) — calculate checkout conversion, revenue per cart session, and the inputs for the Python analysis.
-- [Python notebook](notebooks/shipping_to_billing.ipynb) — explores the monthly conversion gap and compares traffic sources in February and March 2015.
+- [Python notebook](notebooks/notebooks_shipping_to_billing.ipynb) — explores the monthly conversion gap and compares traffic sources in February and March 2015.
 - [CSV inputs](result_csv/) — contain the aggregated SQL results used in the notebook.
